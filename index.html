@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Samboy Tattoo — Hugo | Lettering e Blackwork em Itaquaquecetuba</title>
+<meta name="description" content="Tatuador Hugo em Itaquaquecetuba-SP. Lettering e blackwork, só preto e branco. Valores a partir de R$150, catálogo de trabalhos e como pedir orçamento." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f4f2; --surface:#ffffff; --surface2:#ececea; --ink:#0a0a0a; --muted:#5c5c58;
+    --line:#d9d9d4; --btn-bg:#0a0a0a; --btn-ink:#ffffff; --chip:#ffffff;
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0a0a0a; --surface:#141414; --surface2:#1c1c1c; --ink:#f5f5f2; --muted:#a3a39d; --line:#2a2a2a; --btn-bg:#f5f5f2; --btn-ink:#0a0a0a; --chip:#141414; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Archivo',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:44px}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+  /* HERO */
+  .hero{background:#0a0a0a;color:#f5f5f2;text-align:center;padding:34px 18px 40px}
+  .hero-logo{width:168px;height:168px;object-fit:cover;border-radius:50%;margin:0 auto 18px;border:3px solid #f5f5f2}
+  .hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,12vw,5.2rem);letter-spacing:.04em;line-height:.95;margin:0}
+  .hero .sub{font-size:1.05rem;font-weight:600;margin:10px 0 2px}
+  .hero .loc{color:#bdbdb6;font-size:.95rem;margin:0}
+  .tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 22px}
+  .tags span{border:1px solid #3a3a3a;border-radius:999px;padding:7px 13px;font-size:.82rem;font-weight:600;letter-spacing:.02em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f5f5f2;color:#0a0a0a;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px;font-size:1rem;border:2px solid #f5f5f2;cursor:pointer}
+  .btn.dark{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+  .btn.ghost{background:transparent;color:inherit;border-color:var(--line)}
+  .hero .btn{width:min(100%,380px)}
+  .hero-note{color:#9a9a94;font-size:.85rem;margin-top:12px}
+  /* NAV */
+  .quicknav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+  .quicknav .wrap{display:flex;gap:6px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  .quicknav a{white-space:nowrap;text-decoration:none;font-weight:700;font-size:.9rem;padding:9px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+  /* SECTIONS */
+  section{padding:38px 0 6px}
+  h2{font-family:'Bebas Neue',sans-serif;font-size:2.1rem;letter-spacing:.03em;margin:0 0 6px;line-height:1}
+  .lead{color:var(--muted);margin:0 0 20px;max-width:640px}
+  /* CATALOG */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .filters button{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:700;font-family:inherit;font-size:.9rem;cursor:pointer}
+  .filters button.active{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+  .grid{display:grid;grid-template-columns:1fr;gap:16px}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:920px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .card button.thumb{padding:0;border:0;background:none;width:100%;cursor:pointer;display:block}
+  .card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .card .info{padding:14px 16px 16px}
+  .card h3{margin:0 0 2px;font-size:1.05rem}
+  .card p{margin:0;color:var(--muted);font-size:.9rem}
+  .badge{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:4px 9px;margin-bottom:8px}
+  /* PRICES */
+  .price-grid{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:700px){.price-grid{grid-template-columns:repeat(3,1fr)}}
+  .price{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .price strong{font-family:'Bebas Neue',sans-serif;font-size:2rem;display:block;line-height:1;margin:6px 0 4px}
+  .price p{margin:0;color:var(--muted);font-size:.9rem}
+  .price .k{font-weight:800;font-size:.95rem}
+  .min-banner{background:#0a0a0a;color:#f5f5f2;border-radius:var(--radius);padding:20px;margin-bottom:12px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+  @media(prefers-color-scheme:dark){.min-banner{background:#f5f5f2;color:#0a0a0a}}
+  .min-banner strong{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;line-height:1}
+  .min-banner p{margin:0;opacity:.75;font-size:.9rem;max-width:480px}
+  /* CALC */
+  .calc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .calc label{font-weight:700;font-size:.9rem;display:block;margin:16px 0 6px}
+  .calc label:first-child{margin-top:0}
+  .calc select,.calc input[type="number"]{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+  .calc input[type="range"]{width:100%;accent-color:var(--ink);min-height:36px}
+  .size-row{display:flex;gap:10px;align-items:center}
+  .size-row input[type="number"]{width:110px;flex:none}
+  .result{margin-top:20px;background:var(--surface2);border-radius:14px;padding:18px;text-align:center}
+  .result .val{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;line-height:1}
+  .result p{margin:6px 0 14px;color:var(--muted);font-size:.88rem}
+  /* STEPS */
+  .steps{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:700px){.steps{grid-template-columns:1fr 1fr}}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;gap:14px}
+  .num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--btn-bg);color:var(--btn-ink);display:flex;align-items:center;justify-content:center;font-weight:800}
+  .step h3{margin:2px 0 4px;font-size:1rem}
+  .step p{margin:0;color:var(--muted);font-size:.92rem}
+  .copybox{background:var(--surface);border:1px dashed var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+  .copybox pre{white-space:pre-wrap;font-family:inherit;font-size:.95rem;margin:0 0 14px;line-height:1.6}
+  .copy-feedback{font-size:.88rem;font-weight:700;margin-left:10px}
+  /* CARE */
+  .care-grid{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:700px){.care-grid{grid-template-columns:1fr 1fr}}
+  .care{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .care h3{margin:0 0 10px;font-size:1.05rem}
+  .care ul{margin:0;padding-left:20px;color:var(--muted)}
+  .care li{margin-bottom:7px}
+  .care li::marker{color:var(--ink)}
+  .warn{border:2px solid var(--ink)}
+  .warn strong{color:var(--ink)}
+  /* FAQ */
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.3rem;font-weight:400}
+  details[open ] summary::after{content:"−"}
+  details .a{padding:0 16px 16px;color:var(--muted)}
+  /* FOOTER CTA */
+  .final{background:#0a0a0a;color:#f5f5f2;border-radius:22px;padding:30px 22px;text-align:center;margin:38px 0 10px}
+  .final h2{color:#f5f5f2}
+  .final p{color:#bdbdb6;max-width:480px;margin:0 auto 20px}
+  footer{padding:22px 0 90px;text-align:center;color:var(--muted);font-size:.85rem}
+  /* STICKY CTA */
+  .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .sticky a{display:flex;align-items:center;justify-content:center;background:var(--btn-bg);color:var(--btn-ink);text-decoration:none;font-weight:800;border-radius:999px;padding:14px;font-size:1rem;max-width:520px;margin:0 auto}
+  /* LIGHTBOX */
+  .lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
+  .lb.open{display:flex}
+  .lb img{max-height:82vh;max-width:100%;border-radius:12px;object-fit:contain}
+  .lb figcaption{color:#fff;text-align:center;margin-top:12px;font-weight:600}
+  .lb figure{margin:0;text-align:center}
+  .lb-close{position:absolute;top:14px;right:14px;background:#fff;color:#000;border:0;border-radius:50%;width:46px;height:46px;font-size:1.3rem;cursor:pointer}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-logo" src="assets/logo-tigre.jpg" alt="Logo Samboy Tattoo — tigre com faca, em preto e branco" />
+  <h1>SAMBOY TATTOO</h1>
+  <p class="sub">Hugo — tatuador</p>
+  <p class="loc">Itaquaquecetuba · SP &nbsp;•&nbsp; @_art_samboy_</p>
+  <div class="tags"><span>Lettering</span><span>Blackwork</span><span>Só preto e branco</span><span>Sem colorido</span></div>
+  <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento na DM →</a>
+  <p class="hero-note">Valores a partir de R$ 150. Veja o catálogo e simule o valor da sua ideia aqui embaixo.</p>
+</header>
+
+<nav class="quicknav" aria-label="Ir para">
+  <div class="wrap">
+    <a href="#catalogo">Catálogo</a><a href="#valores">Valores</a><a href="#calculadora">Calculadora</a><a href="#orcamento">Como pedir</a><a href="#cuidados">Cuidados</a><a href="#duvidas">Dúvidas</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="catalogo">
+    <h2>Catálogo — trabalhos</h2>
+    <p class="lead">Trabalhos reais já feitos. Toque na foto pra ver maior. Novos trabalhos entram aqui conforme são postados no Instagram.</p>
+    <div class="filters" role="group" aria-label="Filtrar catálogo">
+      <button class="active" data-filter="all">Todos</button>
+      <button data-filter="lettering">Lettering</button>
+      <button data-filter="blackwork">Blackwork</button>
+      <button data-filter="cicatrizada">Cicatrizada</button>
+    </div>
+    <div class="grid" id="catalogGrid">
+      <article class="card" data-cat="lettering">
+        <button class="thumb" data-full="assets/ayla.jpg" data-caption="Ayla — lettering no peito"><img src="assets/ayla.jpg" alt="Tatuagem lettering Ayla no peito, em preto" loading="lazy" /></button>
+        <div class="info"><span class="badge">Lettering</span><h3>Ayla</h3><p>Lettering no peito, só traço preto.</p></div>
+      </article>
+      <article class="card" data-cat="lettering">
+        <button class="thumb" data-full="assets/yuri.jpg" data-caption="YURI VICTOR — lettering em destaque"><img src="assets/yuri.jpg" alt="Tatuagem lettering YURI VICTOR em preto" loading="lazy" /></button>
+        <div class="info"><span class="badge">Lettering</span><h3>YURI VICTOR</h3><p>Lettering com letras grandes e sombra leve.</p></div>
+      </article>
+      <article class="card" data-cat="blackwork cicatrizada">
+        <button class="thumb" data-full="assets/tio-patinhas.jpg" data-caption="Tio Patinhas — blackwork já cicatrizada, no antebraço"><img src="assets/tio-patinhas.jpg" alt="Tatuagem Tio Patinhas em blackwork já cicatrizada no antebraço" loading="lazy" /></button>
+        <div class="info"><span class="badge">Blackwork · Cicatrizada</span><h3>Tio Patinhas</h3><p>Blackwork no antebraço, já cicatrizada.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="valores">
+    <h2>Valores</h2>
+    <p class="lead">Valor inicial estimado. O preço final é confirmado no orçamento, porque depende do tamanho, do detalhe e do local do corpo.</p>
+    <div class="min-banner">
+      <div><strong>A partir de R$ 150</strong><p>Esse é o valor mínimo de qualquer tatuagem, mesmo as pequenas.</p></div>
+      <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener" style="background:var(--btn-bg);color:var(--btn-ink);border-color:transparent">Confirmar o meu valor</a>
+    </div>
+    <div class="price-grid">
+      <div class="price"><span class="k">Lettering</span><strong>R$ 15<span style="font-size:1rem"> /cm</span></strong><p>Escritas, nomes e frases. A partir desse valor por centímetro.</p></div>
+      <div class="price"><span class="k">Blackwork</span><strong>R$ 20<span style="font-size:1rem"> /cm</span></strong><p>Preto sólido, sombra e textura. A partir desse valor por centímetro.</p></div>
+      <div class="price"><span class="k">Outros estilos P&amp;B</span><strong>R$ 18<span style="font-size:1rem"> /cm</span></strong><p>Outros desenhos em preto e branco. Sem colorido.</p></div>
+    </div>
+  </section>
+
+  <section id="calculadora">
+    <h2>Calculadora de valor</h2>
+    <p class="lead">Simule uma ideia. É só uma estimativa inicial — o valor final o Hugo confirma na DM com a sua referência.</p>
+    <div class="calc">
+      <label for="estilo">Estilo</label>
+      <select id="estilo">
+        <option value="15">Lettering — R$ 15/cm</option>
+        <option value="20">Blackwork — R$ 20/cm</option>
+        <option value="18">Outro estilo preto e branco — R$ 18/cm</option>
+      </select>
+      <label for="tamanhoRange">Tamanho aproximado: <span id="cmLabel">10 cm</span></label>
+      <div class="size-row">
+        <input type="range" id="tamanhoRange" min="3" max="40" value="10" step="1" />
+        <input type="number" id="tamanhoNum" min="3" max="60" value="10" aria-label="Tamanho em centímetros" />
+      </div>
+      <label for="detalhe">Nível de detalhe</label>
+      <select id="detalhe">
+        <option value="1">Simples — traço limpo, pouco detalhe</option>
+        <option value="1.2">Médio — com sombra ou alguns detalhes</option>
+        <option value="1.4">Bem detalhado — bastante sombra e textura</option>
+      </select>
+      <label for="local">Local do corpo</label>
+      <select id="local">
+        <option value="1">Braço, antebraço ou perna</option>
+        <option value="1.15">Costas, peito ou coxa</option>
+        <option value="1.3">Pescoço, mão, pé ou costela</option>
+      </select>
+      <div class="result">
+        <div style="font-weight:700;font-size:.85rem;letter-spacing:.05em">VALOR ESTIMADO A PARTIR DE</div>
+        <div class="val" id="resultado">R$ 150</div>
+        <p id="resultadoNota">Já com o mínimo de R$ 150 aplicado. Valor final confirmado no orçamento.</p>
+        <a class="btn dark" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir o valor exato na DM →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="orcamento">
+    <h2>Como pedir orçamento</h2>
+    <p class="lead">É simples. Manda essas 4 informações na DM do Instagram e o Hugo te passa o valor e os horários.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3>Manda a referência</h3><p>Foto ou desenho da tatuagem que você quer. Pode ser print de inspiração também.</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3>Diz o tamanho em cm</h3><p>Mede com régua mais ou menos o tamanho que você imagina, em centímetros.</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3>Fala o local do corpo</h3><p>Exemplo: antebraço, peito, pescoço, perna. O local muda o valor e o tempo.</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3>Fala o estilo</h3><p>Lettering, blackwork ou outro estilo — sempre só preto e branco, sem colorido.</p></div></div>
+    </div>
+    <div class="copybox">
+      <p style="font-weight:800;margin:0 0 10px">Texto pronto — copia, preenche e manda na DM:</p>
+      <pre id="textoPronto">Oi! Quero um orçamento 🖤
+• Referência: (vou mandar a foto/desenho)
+• Tamanho: ___ cm
+• Local do corpo: ___
+• Estilo: lettering / blackwork / outro P&B</pre>
+      <button class="btn dark" id="copiarBtn" type="button">Copiar o texto</button><span class="copy-feedback" id="copyFeedback" aria-live="polite"></span>
+      <p style="margin:14px 0 0"><a href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener" style="font-weight:800">Abrir a DM do @_art_samboy_ →</a></p>
+    </div>
+
+    <h2 style="margin-top:34px">Como funciona a sessão</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3>Conversa e desenho</h3><p>Você manda a ideia, o Hugo ajusta o desenho pro seu corpo e confirma tamanho e valor antes de marcar.</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3>Decalque</h3><p>No dia, o desenho é passado pra pele com o decalque. Você confere posição e tamanho antes de começar.</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3>Tatuando</h3><p>A sessão é feita com calma, com pausa se precisar. Trabalhos grandes podem precisar de mais de uma sessão.</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3>Cuidados e retorno</h3><p>No final você recebe as orientações de cuidado. Depois de cicatrizar, se precisar de retoque, fala na DM.</p></div></div>
+    </div>
+  </section>
+
+  <section id="cuidados">
+    <h2>Cuidados e cicatrização</h2>
+    <p class="lead">Cuidar bem faz a tatuagem cicatrizar bonita. Segue o que o Hugo indica pros clientes dele.</p>
+    <div class="care-grid">
+      <div class="care">
+        <h3>Nos primeiros dias</h3>
+        <ul>
+          <li>Mantém a tatuagem limpa, lavando com água e sabonete neutro, sem esfregar.</li>
+          <li>Passa uma camada fina de pomada — não encharca.</li>
+          <li>Não arranca casquinha e não coça, mesmo se coçar bastante.</li>
+          <li>Evita sol direto, piscina, mar e academia pesada até cicatrizar.</li>
+          <li>Usa roupa limpa e larga por cima, sem apertar o local.</li>
+        </ul>
+      </div>
+      <div class="care warn">
+        <h3>Pomada certa: Bepantriz Tattoo</h3>
+        <ul>
+          <li><strong>Usa Bepantriz Tattoo (dexpantenol)</strong>, feita pra ajudar na cicatrização da tatuagem.</li>
+          <li>É a pomada que o Hugo recomenda pros clientes dele — é a recomendação do tatuador.</li>
+          <li>Se ficar muito vermelho, inchado, quente ou saindo secreção, fala com o Hugo na DM antes de passar qualquer outra coisa.</li>
+        </ul>
+      </div>
+      <div class="care">
+        <h3>Cicatrização</h3>
+        <ul>
+          <li>A casquinha e a descamação são normais nas primeiras semanas.</li>
+          <li>A pele pode ficar meio esbranquiçada no começo — o preto assenta com o tempo.</li>
+          <li>Hidrata e protege do sol depois de cicatrizada pra manter o preto forte.</li>
+        </ul>
+      </div>
+      <div class="care">
+        <h3>Retoque</h3>
+        <ul>
+          <li>Espera cicatrizar por completo antes de avaliar se precisa retoque.</li>
+          <li>Se algum traço falhar na cicatrização, manda foto na DM que o Hugo avalia.</li>
+          <li>Retoque não é pra mudar o desenho — é pra corrigir o que a pele não segurou.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="duvidas">
+    <h2>Dúvidas frequentes</h2>
+    <details><summary>Você faz tatuagem colorida?</summary><div class="a">Não. O Hugo trabalha só em preto e branco: lettering, blackwork e outros estilos sem cor.</div></details>
+    <details><summary>Qual o valor mínimo?</summary><div class="a">R$ 150. Mesmo tatuagens pequenas começam nesse valor. Daí pra cima depende de tamanho, detalhe e local do corpo — usa a calculadora aqui do site pra ter uma ideia.</div></details>
+    <details><summary>O valor da calculadora é o preço final?</summary><div class="a">Não, é uma estimativa inicial. O preço final o Hugo confirma na DM depois de ver sua referência, o tamanho e o local.</div></details>
+    <details><summary>Como marco um horário?</summary><div class="a">Pela DM do Instagram @_art_samboy_. Manda referência, tamanho em cm, local do corpo e estilo, que ele te passa valor e horários disponíveis.</div></details>
+    <details><summary>Trabalho grande faz em uma sessão só?</summary><div class="a">Depende do tamanho e do detalhe. Alguns trabalhos precisam de duas ou mais sessões — isso é conversado no orçamento, antes de começar.</div></details>
+    <details><summary>Qual pomada eu uso?</summary><div class="a">Bepantriz Tattoo — é a recomendação do tatuador. Se aparecer algo estranho na cicatrização, fala com o Hugo na DM antes de passar qualquer outra coisa.</div></details>
+    <details><summary>Você atende onde?</summary><div class="a">Em Itaquaquecetuba-SP. Chama na DM pra combinar o orçamento e o horário.</div></details>
+  </section>
+
+  <div class="final">
+    <h2>Pronto pra sua tattoo?</h2>
+    <p>Manda sua ideia na DM com referência, tamanho, local e estilo. O Hugo responde com o valor e os horários.</p>
+    <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Chamar no Instagram →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>Samboy Tattoo — Hugo · Itaquaquecetuba-SP<br/>Lettering e blackwork, só preto e branco · @_art_samboy_</p>
+</footer>
+
+<div class="sticky"><a href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento — a partir de R$ 150</a></div>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
+  <figure><div id="lbMedia"></div><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<script>
+(function(){
+  // Catalog filter
+  var btns=document.querySelectorAll('.filters button');
+  var cards=document.querySelectorAll('#catalogGrid .card');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('active')});
+      b.classList.add('active');
+      var f=b.getAttribute('data-filter');
+      cards.forEach(function(c){
+        var cats=(c.getAttribute('data-cat')||'').split(' ');
+        c.classList.toggle('hidden', !(f==='all'||cats.indexOf(f)>-1));
+      });
+    });
+  });
+  // Lightbox
+  var lb=document.getElementById('lightbox'), lbMedia=document.getElementById('lbMedia'), lbCap=document.getElementById('lbCap');
+  document.querySelectorAll('.thumb').forEach(function(t){
+    t.addEventListener('click',function(){
+      var img=t.querySelector('img');
+      lbMedia.innerHTML='';
+      var big=document.createElement('img');
+      big.src=t.getAttribute('data-full'); big.alt=img?img.alt:'';
+      big.style.maxHeight='82vh'; big.style.maxWidth='100%'; big.style.borderRadius='12px'; big.style.margin='0 auto';
+      lbMedia.appendChild(big);
+      lbCap.textContent=t.getAttribute('data-caption')||'';
+      lb.classList.add('open'); document.body.style.overflow='hidden';
+    });
+  });
+  function closeLb(){lb.classList.remove('open');document.body.style.overflow='';}
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
+  // Calculator
+  var estilo=document.getElementById('estilo'), detalhe=document.getElementById('detalhe'), local=document.getElementById('local');
+  var range=document.getElementById('tamanhoRange'), num=document.getElementById('tamanhoNum'), cmLabel=document.getElementById('cmLabel'), res=document.getElementById('resultado'), nota=document.getElementById('resultadoNota');
+  function fmt(v){return 'R$ '+Math.round(v).toLocaleString('pt-BR');}
+  function calc(){
+    var cm=parseFloat(num.value)||0;
+    if(cm<1)cm=1;
+    var total=cm*parseFloat(estilo.value)*parseFloat(detalhe.value)*parseFloat(local.value);
+    var minimo=total<150;
+    if(minimo)total=150;
+    res.textContent=fmt(total);
+    cmLabel.textContent=cm+' cm';
+    nota.textContent=minimo?'Sua ideia ficou abaixo do mínimo, então vale o mínimo de R$ 150. Valor final confirmado no orçamento.':'Valor inicial estimado. O valor final é confirmado no orçamento, na DM.';
+  }
+  range.addEventListener('input',function(){num.value=range.value;calc();});
+  num.addEventListener('input',function(){var v=parseFloat(num.value);if(v>=3&&v<=40)range.value=v;calc();});
+  [estilo,detalhe,local].forEach(function(el){el.addEventListener('change',calc);});
+  calc();
+  // Copy text
+  var copiarBtn=document.getElementById('copiarBtn'), feedback=document.getElementById('copyFeedback');
+  copiarBtn.addEventListener('click',function(){
+    var text=document.getElementById('textoPronto').textContent;
+    function ok(){feedback.textContent='Copiado ✓ Cola na DM agora.';}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');ok();}catch(e){feedback.textContent='Seleciona o texto acima e copia.';}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok).catch(fallback);}else{fallback();}
+  });
+})();
+</script>
+</body>
+</html>
