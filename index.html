@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>Samboy Tattoo — Hugo | Lettering e Blackwork em Itaquaquecetuba</title>
-<meta name="description" content="Tatuador Hugo em Itaquaquecetuba-SP. Lettering e blackwork, só preto e branco. Valores a partir de R$150, catálogo de trabalhos e como pedir orçamento." />
+<meta name="description" content="Tatuador Hugo em Itaquaquecetuba-SP. Lettering e blackwork, só preto e branco. Valores a partir de R$100, catálogo de trabalhos e como pedir orçamento." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -138,7 +138,7 @@
   <p class="loc">Itaquaquecetuba · SP &nbsp;•&nbsp; @_art_samboy_</p>
   <div class="tags"><span>Lettering</span><span>Blackwork</span><span>Só preto e branco</span><span>Sem colorido</span></div>
   <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento na DM →</a>
-  <p class="hero-note">Valores a partir de R$ 150. Veja o catálogo e simule o valor da sua ideia aqui embaixo.</p>
+  <p class="hero-note">Valores a partir de R$ 100. Veja o catálogo e simule o valor da sua ideia aqui embaixo.</p>
 </header>
 
 <nav class="quicknav" aria-label="Ir para">
@@ -178,7 +178,7 @@
     <h2>Valores</h2>
     <p class="lead">Valor inicial estimado. O preço final é confirmado no orçamento, porque depende do tamanho, do detalhe e do local do corpo.</p>
     <div class="min-banner">
-      <div><strong>A partir de R$ 150</strong><p>Esse é o valor mínimo de qualquer tatuagem, mesmo as pequenas.</p></div>
+      <div><strong>A partir de R$ 100</strong><p>Esse é o valor mínimo de qualquer tatuagem, mesmo as pequenas.</p></div>
       <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener" style="background:var(--btn-bg);color:var(--btn-ink);border-color:transparent">Confirmar o meu valor</a>
     </div>
     <div class="price-grid">
@@ -217,8 +217,8 @@
       </select>
       <div class="result">
         <div style="font-weight:700;font-size:.85rem;letter-spacing:.05em">VALOR ESTIMADO A PARTIR DE</div>
-        <div class="val" id="resultado">R$ 150</div>
-        <p id="resultadoNota">Já com o mínimo de R$ 150 aplicado. Valor final confirmado no orçamento.</p>
+        <div class="val" id="resultado">R$ 100</div>
+        <p id="resultadoNota">Já com o mínimo de R$ 100 aplicado. Valor final confirmado no orçamento.</p>
         <a class="btn dark" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir o valor exato na DM →</a>
       </div>
     </div>
@@ -297,7 +297,7 @@
   <section id="duvidas">
     <h2>Dúvidas frequentes</h2>
     <details><summary>Você faz tatuagem colorida?</summary><div class="a">Não. O Hugo trabalha só em preto e branco: lettering, blackwork e outros estilos sem cor.</div></details>
-    <details><summary>Qual o valor mínimo?</summary><div class="a">R$ 150. Mesmo tatuagens pequenas começam nesse valor. Daí pra cima depende de tamanho, detalhe e local do corpo — usa a calculadora aqui do site pra ter uma ideia.</div></details>
+    <details><summary>Qual o valor mínimo?</summary><div class="a">R$ 100. Mesmo tatuagens pequenas começam nesse valor. Daí pra cima depende de tamanho, detalhe e local do corpo — usa a calculadora aqui do site pra ter uma ideia.</div></details>
     <details><summary>O valor da calculadora é o preço final?</summary><div class="a">Não, é uma estimativa inicial. O preço final o Hugo confirma na DM depois de ver sua referência, o tamanho e o local.</div></details>
     <details><summary>Como marco um horário?</summary><div class="a">Pela DM do Instagram @_art_samboy_. Manda referência, tamanho em cm, local do corpo e estilo, que ele te passa valor e horários disponíveis.</div></details>
     <details><summary>Trabalho grande faz em uma sessão só?</summary><div class="a">Depende do tamanho e do detalhe. Alguns trabalhos precisam de duas ou mais sessões — isso é conversado no orçamento, antes de começar.</div></details>
@@ -317,7 +317,7 @@
   <p>Samboy Tattoo — Hugo · Itaquaquecetuba-SP<br/>Lettering e blackwork, só preto e branco · @_art_samboy_</p>
 </footer>
 
-<div class="sticky"><a href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento — a partir de R$ 150</a></div>
+<div class="sticky"><a href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento — a partir de R$ 100</a></div>
 
 <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
   <button class="lb-close" id="lbClose" aria-label="Fechar">✕</button>
@@ -366,11 +366,11 @@
     var cm=parseFloat(num.value)||0;
     if(cm<1)cm=1;
     var total=cm*parseFloat(estilo.value)*parseFloat(detalhe.value)*parseFloat(local.value);
-    var minimo=total<150;
-    if(minimo)total=150;
+    var minimo=total<100;
+    if(minimo)total=100;
     res.textContent=fmt(total);
     cmLabel.textContent=cm+' cm';
-    nota.textContent=minimo?'Sua ideia ficou abaixo do mínimo, então vale o mínimo de R$ 150. Valor final confirmado no orçamento.':'Valor inicial estimado. O valor final é confirmado no orçamento, na DM.';
+    nota.textContent=minimo?'Sua ideia ficou abaixo do mínimo, então vale o mínimo de R$ 100. Valor final confirmado no orçamento.':'Valor inicial estimado. O valor final é confirmado no orçamento, na DM.';
   }
   range.addEventListener('input',function(){num.value=range.value;calc();});
   num.addEventListener('input',function(){var v=parseFloat(num.value);if(v>=3&&v<=40)range.value=v;calc();});
