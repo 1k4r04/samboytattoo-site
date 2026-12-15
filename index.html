@@ -111,7 +111,15 @@
   summary::after{content:"+";font-size:1.3rem;font-weight:400}
   details[open ] summary::after{content:"−"}
   details .a{padding:0 16px 16px;color:var(--muted)}
-  /* FOOTER CTA */
+  /* MATERIAIS */
+.mat-grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.mat-grid{grid-template-columns:1fr 1fr 1fr}}
+.mat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column}
+.mat h3{margin:0 0 8px;font-size:1.05rem}
+.mat p{margin:0 0 16px;color:var(--muted);font-size:.92rem;flex:1}
+.mat .btn{align-self:flex-start}
+.mat-note{color:var(--muted);font-size:.85rem;margin-top:12px}
+/* FOOTER CTA */
   .final{background:#0a0a0a;color:#f5f5f2;border-radius:22px;padding:30px 22px;text-align:center;margin:38px 0 10px}
   .final h2{color:#f5f5f2}
   .final p{color:#bdbdb6;max-width:480px;margin:0 auto 20px}
@@ -143,7 +151,7 @@
 
 <nav class="quicknav" aria-label="Ir para">
   <div class="wrap">
-    <a href="#catalogo">Catálogo</a><a href="#valores">Valores</a><a href="#calculadora">Calculadora</a><a href="#orcamento">Como pedir</a><a href="#cuidados">Cuidados</a><a href="#duvidas">Dúvidas</a>
+    <a href="#catalogo">Catálogo</a><a href="#valores">Valores</a><a href="#calculadora">Calculadora</a><a href="#orcamento">Como pedir</a><a href="#cuidados">Cuidados</a><a href="#duvidas">Dúvidas</a><a href="#materiais">Materiais</a>
   </div>
 </nav>
 
@@ -305,7 +313,16 @@
     <details><summary>Você atende onde?</summary><div class="a">Em Itaquaquecetuba-SP. Chama na DM pra combinar o orçamento e o horário.</div></details>
   </section>
 
-  <div class="final">
+    <section id="materiais">
+    <h2>Materiais que eu uso</h2>
+    <div class="mat-grid">
+      <div class="mat"><h3>Bepantriz Tattoo</h3><p>A pomada que eu recomendo pros clientes cuidarem da tatuagem na cicatrização.</p><a class="btn dark" href="https://meli.la/1ka3f9K" target="_blank" rel="noopener sponsored">Ver no Mercado Livre →</a></div>
+      <div class="mat"><h3>Luva nitrílica preta</h3><p>Descarpack, caixa com 100 unidades, tamanho M. A que eu uso nas sessões.</p><a class="btn dark" href="https://meli.la/2AJHefN" target="_blank" rel="noopener sponsored">Ver no Mercado Livre →</a></div>
+      <div class="mat"><h3>Papel pra decalque</h3><p>Inkdraw Paper A4, pacote com 50 folhas, pra imprimir o decalque na impressora térmica.</p><a class="btn dark" href="https://meli.la/2G6ZFrJ" target="_blank" rel="noopener sponsored">Ver no Mercado Livre →</a></div>
+    </div>
+    <p class="mat-note">Comprando por esses links, você apoia meu trabalho sem pagar nada a mais.</p>
+  </section>
+<div class="final">
     <h2>Pronto pra sua tattoo?</h2>
     <p>Manda sua ideia na DM com referência, tamanho, local e estilo. O Hugo responde com o valor e os horários.</p>
     <a class="btn" href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Chamar no Instagram →</a>
