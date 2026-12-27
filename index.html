@@ -166,6 +166,27 @@
   .lb figcaption{color:#fff;text-align:center;margin-top:12px;font-weight:600}
   .lb figure{margin:0;text-align:center}
   .lb-close{position:absolute;top:14px;right:14px;background:#fff;color:#000;border:0;border-radius:50%;width:46px;height:46px;font-size:1.3rem;cursor:pointer}
+
+  /* CHECKOUT */
+  .co-steps{display:flex;gap:6px;margin:14px 0 18px}
+  .co-steps span{flex:1;text-align:center;font-size:.78rem;font-weight:800;padding:8px 2px;border-radius:999px;background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+  .co-steps span.on{background:var(--btn-bg);color:var(--btn-ink);border-color:var(--btn-bg)}
+  .co-summary{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;margin-bottom:16px}
+  .co-summary .row{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:.95rem}
+  .co-summary .row.total{font-weight:800;font-size:1.08rem;border-top:1px solid var(--line);margin-top:8px;padding-top:10px}
+  .co-form{text-align:left}
+  .co-form label{font-weight:700;font-size:.88rem;display:block;margin:14px 0 6px}
+  .co-form input,.co-form select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:1rem}
+  .co-form input.invalid{border-color:#e05252;outline:1px solid #e05252}
+  .co-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+  .co-grid .full{grid-column:1/-1}
+  .co-error{display:none;background:#3a1414;border:1px solid #e05252;color:#ffd7d7;border-radius:12px;padding:12px 14px;margin-top:16px;font-size:.92rem;text-align:left}
+  .co-error.show{display:block}
+  .co-addr{text-align:left;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 16px;font-size:.95rem}
+  .co-addr strong{display:block;margin-bottom:4px}
+  .co-done-icon{width:72px;height:72px;border-radius:50%;background:var(--btn-bg);color:var(--btn-ink);display:flex;align-items:center;justify-content:center;font-size:2.2rem;font-weight:800;margin:6px auto 14px}
+  .co-ordernum{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:.06em;line-height:1;margin:4px 0 12px}
+  .pix-panel .btn.ghost{color:var(--ink)}
   .hidden{display:none!important}
 </style>
 </head>
@@ -201,43 +222,43 @@
     </div>
     <div class="grid" id="catalogGrid">
       <article class="card" data-cat="lettering">
-        <button class="thumb" data-full="assets/catalogo-ayla.jpg" data-caption="Ayla — lettering no peito, finalizada"><img src="assets/catalogo-ayla.jpg" alt="Tatuagem lettering Ayla finalizada no peito, preenchida em preto" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-ayla-v2.jpg" data-caption="Ayla — lettering no peito, finalizada"><img src="assets/catalogo-ayla-v2.jpg" alt="Tatuagem lettering Ayla finalizada no peito, preenchida em preto" loading="lazy" /></button>
         <div class="info"><span class="badge">Lettering</span><h3>Ayla</h3><p>Lettering no peito, finalizada em preto.</p></div>
       </article>
       <article class="card" data-cat="blackwork">
-        <button class="thumb" data-full="assets/catalogo-anjinho.jpg" data-caption="Anjinho — blackwork no peito, com lettering no braço do anjo"><img src="assets/catalogo-anjinho.jpg" alt="Tatuagem blackwork de anjinho com auréola e dinheiro no peito" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-anjinho-v2.jpg" data-caption="Anjinho — blackwork no peito, com lettering no braço do anjo"><img src="assets/catalogo-anjinho-v2.jpg" alt="Tatuagem blackwork de anjinho com auréola e dinheiro no peito" loading="lazy" /></button>
         <div class="info"><span class="badge">Blackwork</span><h3>Anjinho</h3><p>Blackwork no peito, com lettering no braço do anjo.</p></div>
       </article>
       <article class="card" data-cat="lettering cicatrizada">
-        <button class="thumb" data-full="assets/catalogo-yuri-victor.jpg" data-caption="YURI VICTOR — lettering cicatrizada na coxa"><img src="assets/catalogo-yuri-victor.jpg" alt="Tatuagem lettering YURI VICTOR já cicatrizada na coxa" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-yuri-victor-v2.jpg" data-caption="YURI VICTOR — lettering cicatrizada na coxa"><img src="assets/catalogo-yuri-victor-v2.jpg" alt="Tatuagem lettering YURI VICTOR já cicatrizada na coxa" loading="lazy" /></button>
         <div class="info"><span class="badge">Lettering · Cicatrizada</span><h3>YURI VICTOR</h3><p>Lettering bubble na coxa, já cicatrizada.</p></div>
       </article>
       <article class="card" data-cat="blackwork cicatrizada">
-        <button class="thumb" data-full="assets/catalogo-tio-patinhas.jpg" data-caption="Tio Patinhas — blackwork no braço, já cicatrizada"><img src="assets/catalogo-tio-patinhas.jpg" alt="Tatuagem Tio Patinhas em blackwork no braço, já cicatrizada" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-tio-patinhas-v2.jpg" data-caption="Tio Patinhas — blackwork no braço, já cicatrizada"><img src="assets/catalogo-tio-patinhas-v2.jpg" alt="Tatuagem Tio Patinhas em blackwork no braço, já cicatrizada" loading="lazy" /></button>
         <div class="info"><span class="badge">Blackwork · Cicatrizada</span><h3>Tio Patinhas</h3><p>Blackwork no braço, já cicatrizada.</p></div>
       </article>
       <article class="card" data-cat="lettering cicatrizada">
-        <button class="thumb" data-full="assets/catalogo-ester-antebraco-1.jpg" data-caption="Lettering no antebraço — cicatrizada"><img src="assets/catalogo-ester-antebraco-1.jpg" alt="Tatuagem lettering bubble no antebraço, já cicatrizada" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-ester-antebraco-1-v2.jpg" data-caption="Lettering no antebraço — cicatrizada"><img src="assets/catalogo-ester-antebraco-1-v2.jpg" alt="Tatuagem lettering bubble no antebraço, já cicatrizada" loading="lazy" /></button>
         <div class="info"><span class="badge">Lettering · Cicatrizada</span><h3>Lettering no antebraço</h3><p>Nome em lettering bubble, já cicatrizado.</p></div>
       </article>
       <article class="card" data-cat="lettering cicatrizada">
-        <button class="thumb" data-full="assets/catalogo-ester-antebraco-2.jpg" data-caption="Lettering no outro antebraço — cicatrizada"><img src="assets/catalogo-ester-antebraco-2.jpg" alt="Tatuagem lettering bubble no outro antebraço, já cicatrizada" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-ester-antebraco-2-v2.jpg" data-caption="Lettering no outro antebraço — cicatrizada"><img src="assets/catalogo-ester-antebraco-2-v2.jpg" alt="Tatuagem lettering bubble no outro antebraço, já cicatrizada" loading="lazy" /></button>
         <div class="info"><span class="badge">Lettering · Cicatrizada</span><h3>Lettering no outro antebraço</h3><p>Nome em lettering bubble, já cicatrizado.</p></div>
       </article>
       <article class="card" data-cat="blackwork cicatrizada">
-        <button class="thumb" data-full="assets/catalogo-ester-joelho.jpg" data-caption="Tribal no joelho — cicatrizada"><img src="assets/catalogo-ester-joelho.jpg" alt="Tatuagem tribal em volta do joelho, já cicatrizada" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-ester-joelho-v2.jpg" data-caption="Tribal no joelho — cicatrizada"><img src="assets/catalogo-ester-joelho-v2.jpg" alt="Tatuagem tribal em volta do joelho, já cicatrizada" loading="lazy" /></button>
         <div class="info"><span class="badge">Blackwork · Cicatrizada</span><h3>Tribal no joelho</h3><p>Desenho tribal em volta do joelho, já cicatrizado.</p></div>
       </article>
       <article class="card" data-cat="blackwork">
-        <button class="thumb" data-full="assets/catalogo-braco-olho-full.jpg" data-caption="Olho alado — blackwork no braço"><img src="assets/catalogo-braco-olho.jpg" alt="Tatuagem blackwork de olho com asas no braço" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-braco-olho-full-v2.jpg" data-caption="Olho alado — blackwork no braço"><img src="assets/catalogo-braco-olho-v2.jpg" alt="Tatuagem blackwork de olho com asas no braço" loading="lazy" /></button>
         <div class="info"><span class="badge">Blackwork</span><h3>Olho alado no braço</h3><p>Blackwork no braço, olho com asas e sombra.</p></div>
       </article>
       <article class="card" data-cat="blackwork">
-        <button class="thumb" data-full="assets/catalogo-braco-mao-full.jpg" data-caption="Mão com coroa de espinhos — blackwork no braço"><img src="assets/catalogo-braco-mao.jpg" alt="Tatuagem blackwork de mão segurando coroa de espinhos no braço" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-braco-mao-full-v2.jpg" data-caption="Mão com coroa de espinhos — blackwork no braço"><img src="assets/catalogo-braco-mao-v2.jpg" alt="Tatuagem blackwork de mão segurando coroa de espinhos no braço" loading="lazy" /></button>
         <div class="info"><span class="badge">Blackwork</span><h3>Mão e coroa de espinhos</h3><p>Blackwork no braço, parte do fechamento.</p></div>
       </article>
       <article class="card" data-cat="lettering">
-        <button class="thumb" data-full="assets/catalogo-lettering-pescoco.jpg" data-caption="Lettering no pescoço"><img src="assets/catalogo-lettering-pescoco.jpg" alt="Tatuagem lettering blackletter no pescoço" loading="lazy" /></button>
+        <button class="thumb" data-full="assets/catalogo-lettering-pescoco-v2.jpg" data-caption="Lettering no pescoço"><img src="assets/catalogo-lettering-pescoco-v2.jpg" alt="Tatuagem lettering blackletter no pescoço" loading="lazy" /></button>
         <div class="info"><span class="badge">Lettering</span><h3>Lettering no pescoço</h3><p>Blackletter grande, só no traço preto.</p></div>
       </article>
     </div>
@@ -365,7 +386,7 @@
 
   <section id="loja">
     <h2>Materiais</h2>
-    <p class="lead">Materiais de tatuagem à venda direto comigo: tinta preta, cartucho, luva, filme e o resto do dia a dia da sessão. Toca em <strong>Pagar com Pix</strong>: aparece o QR Code já com R$ 5 de frete somados. Depois de pagar, manda o comprovante e seu endereço no WhatsApp.</p>
+    <p class="lead">Materiais de tatuagem à venda direto comigo: tinta preta, cartucho, luva, filme e o resto do dia a dia da sessão. Compra direto aqui no site, igual loja: toca em <strong>Comprar</strong>, preenche seu endereço de entrega, paga no Pix já com R$ 5 de frete somados e aguarda o pedido chegar na sua casa.</p>
     <div class="shop-grid">
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-tinta-30ml.jpg" alt="Foto real da tinta Easy Glow Raven Black 30ml da Electric Ink" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
@@ -374,7 +395,7 @@
         <div class="price-val">R$ 92,90</div></div></div>
         <p>Pra quem tá começando ou quer repor o preto do dia a dia.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 97,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 30ml" data-price="92.90" data-txid="SAMBOYMAT1">Pagar com Pix — R$ 97,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 30ml" data-price="92.90" data-txid="SAMBOYMAT1">Comprar — R$ 97,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-tinta-120ml.jpg" alt="Foto real da tinta preta Electric Ink 120ml" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
@@ -383,7 +404,7 @@
         <div class="price-val">R$ 154,90</div></div></div>
         <p>O tamanho do meio, pra quem tatua com frequência.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 159,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 120ml" data-price="154.90" data-txid="SAMBOYMAT2">Pagar com Pix — R$ 159,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 120ml" data-price="154.90" data-txid="SAMBOYMAT2">Comprar — R$ 159,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-tinta-240ml.jpg" alt="Foto real da tinta Raven Black 240ml da Electric Ink" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
@@ -392,7 +413,7 @@
         <div class="price-val">R$ 299,90</div></div></div>
         <p>O maior, pra quem já tem bastante trabalho na agenda.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 304,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 240ml" data-price="299.90" data-txid="SAMBOYMAT3">Pagar com Pix — R$ 304,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Tinta preta 240ml" data-price="299.90" data-txid="SAMBOYMAT3">Comprar — R$ 304,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-cartucho-gt.jpg" alt="Foto real da caixa de cartuchos GT Premium, 20 unidades" loading="lazy" /><div class="shop-info"><span class="badge">Cartucho</span>
@@ -401,7 +422,7 @@
         <div class="price-val">R$ 164,90</div></div></div>
         <p>Caixa com 20 cartuchos. Traço fino pra lettering e detalhe.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 169,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Cartucho GT Premium 03RL" data-price="164.90" data-txid="SAMBOYMAT4">Pagar com Pix — R$ 169,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Cartucho GT Premium 03RL" data-price="164.90" data-txid="SAMBOYMAT4">Comprar — R$ 169,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-cartucho-gt.jpg" alt="Foto real da caixa de cartuchos GT Premium, 20 unidades" loading="lazy" /><div class="shop-info"><span class="badge">Cartucho</span>
@@ -410,7 +431,7 @@
         <div class="price-val">R$ 164,90</div></div></div>
         <p>Caixa com 20 cartuchos. Traço do dia a dia, firme e limpo.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 169,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Cartucho GT Premium 05RL" data-price="164.90" data-txid="SAMBOYMAT5">Pagar com Pix — R$ 169,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Cartucho GT Premium 05RL" data-price="164.90" data-txid="SAMBOYMAT5">Comprar — R$ 169,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-luva-medix.jpg" alt="Foto real da caixa de luvas nitrílicas pretas Medix, 100 unidades" loading="lazy" /><div class="shop-info"><span class="badge">Luva</span>
@@ -419,7 +440,7 @@
         <div class="price-val">R$ 37,90</div></div></div>
         <p>Caixa com 100 luvas pretas, pra sessão inteira sem faltar.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 42,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Luva nitrílica preta" data-price="37.90" data-txid="SAMBOYMAT6">Pagar com Pix — R$ 42,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Luva nitrílica preta" data-price="37.90" data-txid="SAMBOYMAT6">Comprar — R$ 42,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-filme-pvc-wyda.jpg" alt="Foto real do filme de PVC Wyda 300m" loading="lazy" /><div class="shop-info"><span class="badge">Filme</span>
@@ -428,7 +449,7 @@
         <div class="price-val">R$ 19,90</div></div></div>
         <p>Rolo grande pra proteger bancada, maca e equipamento.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 24,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Filme PVC" data-price="19.90" data-txid="SAMBOYMAT7">Pagar com Pix — R$ 24,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Filme PVC" data-price="19.90" data-txid="SAMBOYMAT7">Comprar — R$ 24,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-papel-snob.jpg" alt="Foto real do papel toalha Snob, pacote com 2 rolos" loading="lazy" /><div class="shop-info"><span class="badge">Papel toalha</span>
@@ -437,7 +458,7 @@
         <div class="price-val">R$ 14,90</div></div></div>
         <p>Pacote com 2 rolos, pra limpar sem soltar fiapo na pele.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 19,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Papel toalha Snob" data-price="14.90" data-txid="SAMBOYMAT8">Pagar com Pix — R$ 19,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Papel toalha Snob" data-price="14.90" data-txid="SAMBOYMAT8">Comprar — R$ 19,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-batoque-artpig.jpg" alt="Foto real dos batoques de silicone Artpig tamanho M, pote com 100 unidades" loading="lazy" /><div class="shop-info"><span class="badge">Batoque</span>
@@ -446,7 +467,7 @@
         <div class="price-val">R$ 12,90</div></div></div>
         <p>Pacote com 100 batoques tamanho M pra tinta da sessão.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 17,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Batoque M" data-price="12.90" data-txid="SAMBOYMAT9">Pagar com Pix — R$ 17,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Batoque M" data-price="12.90" data-txid="SAMBOYMAT9">Comprar — R$ 17,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-vaselina.jpg" alt="Foto real da vaselina Slip Electric Ink 250g" loading="lazy" /><div class="shop-info"><span class="badge">Vaselina</span>
@@ -455,7 +476,7 @@
         <div class="price-val">R$ 38,90</div></div></div>
         <p>Pote de 250g pra deslizar a agulha e proteger a pele na sessão.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 43,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Vaselina" data-price="38.90" data-txid="SAMBOYMAT10">Pagar com Pix — R$ 43,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Vaselina" data-price="38.90" data-txid="SAMBOYMAT10">Comprar — R$ 43,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-bepantriz-tattoo.jpg" alt="Foto real da Bepantriz Tattoo 20g da Cimed" loading="lazy" /><div class="shop-info"><span class="badge">Pomada</span>
@@ -464,7 +485,7 @@
         <div class="price-val">R$ 22,90</div></div></div>
         <p>A pomada que eu indico pros meus clientes cuidarem da tattoo.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 27,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Bepantriz Tattoo" data-price="22.90" data-txid="SAMBOYMAT11">Pagar com Pix — R$ 27,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Bepantriz Tattoo" data-price="22.90" data-txid="SAMBOYMAT11">Comprar — R$ 27,90</button>
       </div>
       <div class="shop">
         <div class="shop-top"><img class="shop-img" src="assets/real-pele-sintetica.jpg" alt="Foto real de folha de pele sintética para treino de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Treino</span>
@@ -473,10 +494,10 @@
         <div class="price-val">R$ 18,90</div></div></div>
         <p>Folha 20x30 pra treinar traço, sombra e rastelado.</p>
         <p class="frete">+ R$ 5,00 de frete = <strong>R$ 23,90</strong> no Pix</p>
-        <button class="btn dark pix-btn" type="button" data-name="Pele sintética" data-price="18.90" data-txid="SAMBOYMAT12">Pagar com Pix — R$ 23,90</button>
+        <button class="btn dark pix-btn" type="button" data-name="Pele sintética" data-price="18.90" data-txid="SAMBOYMAT12">Comprar — R$ 23,90</button>
       </div>
     </div>
-    <p class="shop-note">Foto real do produto em todos os itens. Frete fixo de R$ 5 já somado no total do Pix. Depois de pagar, envia o comprovante e o endereço de entrega no WhatsApp pra eu separar seu pedido.</p>
+    <p class="shop-note">Foto real do produto em todos os itens. Frete fixo de R$ 5 por pedido, já somado no total. Você preenche o endereço, paga no Pix e só aguarda a entrega — sem precisar mandar mensagem.</p>
   </section>
 
   <section id="duvidas">
@@ -505,19 +526,79 @@
 <div class="sticky"><a href="https://www.instagram.com/_art_samboy_/" target="_blank" rel="noopener">Pedir orçamento — a partir de R$ 100</a></div>
 
 
-<div class="pix-modal" id="pixModal" role="dialog" aria-modal="true" aria-label="Pagar com Pix">
+<div class="pix-modal" id="pixModal" role="dialog" aria-modal="true" aria-label="Finalizar compra">
   <div class="pix-panel">
     <button class="pix-close" id="pixClose" aria-label="Fechar">✕</button>
-    <h3 id="pixTitle">Pagar com Pix</h3>
-    <p class="pix-lines" id="pixLines"></p>
-    <div class="pix-total" id="pixTotal"></div>
-    <div id="pixQr" aria-label="QR Code Pix"></div>
-    <label for="pixCode" style="font-weight:700;font-size:.9rem;display:block;margin-bottom:6px">Pix copia e cola</label>
-    <textarea class="pix-code" id="pixCode" readonly></textarea>
-    <button class="btn dark" id="pixCopy" type="button">Copiar código Pix</button>
-    <span class="copy-feedback" id="pixFeedback" aria-live="polite"></span>
-    <a class="btn ghost" id="pixWhats" href="https://wa.me/5511957212065" target="_blank" rel="noopener">Depois de pagar: comprovante + endereço no WhatsApp</a>
-    <p class="pix-note">Confere o nome do recebedor no seu banco antes de confirmar. Depois do pagamento, manda o comprovante e o endereço de entrega no WhatsApp.</p>
+    <h3 id="pixTitle">Finalizar compra</h3>
+    <div class="co-steps" aria-hidden="true">
+      <span id="coStepTag1" class="on">1 · Endereço</span><span id="coStepTag2">2 · Pagamento</span><span id="coStepTag3">3 · Pronto</span>
+    </div>
+
+    <!-- PASSO 1: dados e endereço -->
+    <div id="coStep1">
+      <div class="co-summary" id="coSummary1"></div>
+      <form class="co-form" id="coForm" novalidate>
+        <label for="coNome">Nome completo *</label>
+        <input id="coNome" type="text" autocomplete="name" placeholder="Seu nome" />
+        <div class="co-grid">
+          <div><label for="coEmail">E-mail *</label>
+          <input id="coEmail" type="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" /></div>
+          <div><label for="coTel">Telefone *</label>
+          <input id="coTel" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 99999-9999" /></div>
+          <div><label for="coCpf">CPF (opcional)</label>
+          <input id="coCpf" type="text" inputmode="numeric" placeholder="000.000.000-00" /></div>
+          <div><label for="coQtd">Quantidade</label>
+          <select id="coQtd"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+        </div>
+        <label for="coCep">CEP *</label>
+        <input id="coCep" type="text" autocomplete="postal-code" inputmode="numeric" placeholder="00000-000" />
+        <div class="co-grid">
+          <div class="full"><label for="coRua">Rua / Avenida *</label>
+          <input id="coRua" type="text" autocomplete="street-address" placeholder="Nome da rua" /></div>
+          <div><label for="coNum">Número *</label>
+          <input id="coNum" type="text" inputmode="numeric" placeholder="123" /></div>
+          <div><label for="coComp">Complemento</label>
+          <input id="coComp" type="text" placeholder="Apto, bloco, fundos…" /></div>
+          <div><label for="coBairro">Bairro *</label>
+          <input id="coBairro" type="text" placeholder="Seu bairro" /></div>
+          <div><label for="coCidade">Cidade *</label>
+          <input id="coCidade" type="text" autocomplete="address-level2" placeholder="Sua cidade" /></div>
+          <div><label for="coUf">UF *</label>
+          <input id="coUf" type="text" maxlength="2" autocomplete="address-level1" placeholder="SP" style="text-transform:uppercase" /></div>
+        </div>
+        <div class="co-error" id="coError" role="alert"></div>
+        <button class="btn dark" id="coToPay" type="submit">Continuar para o pagamento →</button>
+      </form>
+    </div>
+
+    <!-- PASSO 2: pagamento Pix -->
+    <div id="coStep2" class="hidden">
+      <div class="co-summary" id="coSummary2"></div>
+      <div class="co-addr" id="coAddrBox"></div>
+      <p class="pix-lines">Paga no Pix pra confirmar o pedido:</p>
+      <div class="pix-total" id="pixTotal"></div>
+      <div id="pixQr" aria-label="QR Code Pix"></div>
+      <label for="pixCode" style="font-weight:700;font-size:.9rem;display:block;margin-bottom:6px">Pix copia e cola</label>
+      <textarea class="pix-code" id="pixCode" readonly></textarea>
+      <button class="btn dark" id="pixCopy" type="button">Copiar código Pix</button>
+      <span class="copy-feedback" id="pixFeedback" aria-live="polite"></span>
+      <button class="btn dark" id="coPaid" type="button">Já paguei ✓</button>
+      <button class="btn ghost" id="coBack" type="button">← Corrigir endereço</button>
+      <p class="pix-note">Confere o nome do recebedor no seu banco antes de confirmar o Pix.</p>
+    </div>
+
+    <!-- PASSO 3: confirmação -->
+    <div id="coStep3" class="hidden">
+      <div class="co-done-icon">✓</div>
+      <h3 style="margin:0">Pedido recebido!</h3>
+      <p class="pix-lines">Número do seu pedido:</p>
+      <div class="co-ordernum" id="coOrderNum"></div>
+      <div class="co-summary" id="coSummary3"></div>
+      <div class="co-addr" id="coAddrBox3"></div>
+      <p class="pix-note">Agora é só aguardar a entrega no endereço acima. Guarda o número do pedido — é ele que identifica sua compra. Assim que o Pix cair, seu pedido entra na separação e sai pra entrega.</p>
+      <button class="btn ghost" id="coReceipt" type="button">Baixar comprovante do pedido</button>
+      <button class="btn dark" id="coDone" type="button">Continuar comprando</button>
+    </div>
   </div>
 </div>
 
@@ -582,7 +663,8 @@ var QRCode;!function(){function a(a){this.mode=c.MODE_8BIT_BYTE,this.data=a,this
   [estilo,detalhe,local].forEach(function(el){el.addEventListener('change',calc);});
   calc();
 
-  // Pix (BR Code estatico) — produto + R$ 5 de frete
+  // Checkout da loja: endereço -> Pix (BR Code estatico) -> confirmação
+  // NOTA: pagina estatica nao envia o pedido pra nenhum servidor; ver relatorio.
   var PIX_KEY='16561026411', PIX_NAME='HUGO RAMOS DA SILVA', PIX_CITY='ITAQUAQUECETUBA', FRETE=5;
   function emv(id,val){var l=('0'+val.length).slice(-2);return id+l+val;}
   function crc16(str){var crc=0xFFFF;for(var i=0;i<str.length;i++){crc^=str.charCodeAt(i)<<8;for(var j=0;j<8;j++){crc=(crc&0x8000)?((crc<<1)^0x1021):(crc<<1);crc&=0xFFFF;}}return ('0000'+crc.toString(16).toUpperCase()).slice(-4);}
@@ -592,29 +674,126 @@ var QRCode;!function(){function a(a){this.mode=c.MODE_8BIT_BYTE,this.data=a,this
     return p+crc16(p);
   }
   function money(v){return 'R$ '+v.toFixed(2).replace('.',',');}
-  var pixModal=document.getElementById('pixModal');
+  function $(id){return document.getElementById(id);}
+  var pixModal=$('pixModal'), order=null;
   function closePix(){pixModal.classList.remove('open');document.body.style.overflow='';}
+  function showStep(n){
+    [1,2,3].forEach(function(i){
+      $('coStep'+i).classList.toggle('hidden',i!==n);
+      $('coStepTag'+i).classList.toggle('on',i===n);
+    });
+    var panel=pixModal.querySelector('.pix-panel'); if(panel)panel.scrollTop=0;
+  }
+  function totals(){var sub=order.price*order.qty;return{sub:sub,total:sub+FRETE};}
+  function summaryHtml(){
+    var t=totals();
+    return '<div class="row"><span>'+order.name+(order.qty>1?' × '+order.qty:'')+'</span><span>'+money(t.sub)+'</span></div>'
+      +'<div class="row"><span>Frete</span><span>'+money(FRETE)+'</span></div>'
+      +'<div class="row total"><span>Total</span><span>'+money(t.total)+'</span></div>';
+  }
+  function addrHtml(){
+    var a=order.addr;
+    return '<strong>Entregar para '+a.nome+'</strong>'
+      +a.rua+', '+a.numero+(a.complemento?' — '+a.complemento:'')+'<br>'
+      +a.bairro+' · '+a.cidade+'/'+a.uf+'<br>CEP '+a.cep;
+  }
+  function newOrderCode(){
+    var d=new Date(), pad=function(n){return ('0'+n).slice(-2);};
+    var rand='';var chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    for(var i=0;i<4;i++)rand+=chars.charAt(Math.floor(Math.random()*chars.length));
+    return 'SB'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+rand;
+  }
   document.querySelectorAll('.pix-btn').forEach(function(b){
     b.addEventListener('click',function(){
-      var name=b.getAttribute('data-name'), price=parseFloat(b.getAttribute('data-price')), total=price+FRETE;
-      var code=pixPayload(total,b.getAttribute('data-txid'));
-      document.getElementById('pixTitle').textContent=name;
-      document.getElementById('pixLines').textContent='Produto '+money(price)+' + frete '+money(FRETE);
-      document.getElementById('pixTotal').textContent=money(total);
-      document.getElementById('pixCode').value=code;
-      document.getElementById('pixFeedback').textContent='';
-      var qr=document.getElementById('pixQr'); qr.innerHTML='';
-      if(window.QRCode){new QRCode(qr,{text:code,width:232,height:232,correctLevel:QRCode.CorrectLevel.M});}
-      else{qr.textContent='Usa o Pix copia e cola aqui embaixo.';}
-      document.getElementById('pixWhats').href='https://wa.me/5511957212065?text='+encodeURIComponent('Oi! Paguei no Pix o '+name+' ('+money(total)+' com frete). Vou mandar o comprovante e meu endereço de entrega:');
+      order={name:b.getAttribute('data-name'),price:parseFloat(b.getAttribute('data-price')),qty:1,code:newOrderCode(),addr:null};
+      $('coQtd').value='1';
+      $('pixTitle').textContent='Comprar — '+order.name;
+      $('coSummary1').innerHTML=summaryHtml();
+      $('coError').classList.remove('show');
+      showStep(1);
       pixModal.classList.add('open');document.body.style.overflow='hidden';
     });
   });
-  document.getElementById('pixClose').addEventListener('click',closePix);
+  $('coQtd').addEventListener('change',function(){
+    if(!order)return;order.qty=parseInt(this.value,10)||1;
+    $('coSummary1').innerHTML=summaryHtml();
+  });
+  // Mascaras simples
+  function mask(el,fn){el.addEventListener('input',function(){el.value=fn(el.value);el.classList.remove('invalid');});}
+  mask($('coCep'),function(v){v=v.replace(/\D/g,'').slice(0,8);return v.length>5?v.slice(0,5)+'-'+v.slice(5):v;});
+  mask($('coCpf'),function(v){v=v.replace(/\D/g,'').slice(0,11);return v.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2');});
+  mask($('coTel'),function(v){v=v.replace(/\D/g,'').slice(0,11);if(v.length>6)return '('+v.slice(0,2)+') '+v.slice(2,7)+'-'+v.slice(7);if(v.length>2)return '('+v.slice(0,2)+') '+v.slice(2);return v;});
+  mask($('coUf'),function(v){return v.replace(/[^a-zA-Z]/g,'').slice(0,2).toUpperCase();});
+  ['coNome','coEmail','coRua','coNum','coBairro','coCidade'].forEach(function(id){
+    $(id).addEventListener('input',function(){this.classList.remove('invalid');});
+  });
+  $('coForm').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!order)return;
+    var v=function(id){return $(id).value.trim();};
+    var checks=[
+      ['coNome',v('coNome').length>=3,'Preenche seu nome completo.'],
+      ['coEmail',/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('coEmail')),'Confere o e-mail — parece incompleto.'],
+      ['coTel',v('coTel').replace(/\D/g,'').length>=10,'Confere o telefone com DDD.'],
+      ['coCep',v('coCep').replace(/\D/g,'').length===8,'Confere o CEP — são 8 números.'],
+      ['coRua',v('coRua').length>=3,'Preenche a rua/avenida.'],
+      ['coNum',v('coNum').length>=1,'Preenche o número da casa/prédio.'],
+      ['coBairro',v('coBairro').length>=2,'Preenche o bairro.'],
+      ['coCidade',v('coCidade').length>=2,'Preenche a cidade.'],
+      ['coUf',/^[A-Z]{2}$/.test(v('coUf')),'Preenche a UF com 2 letras (ex.: SP).']
+    ];
+    var firstBad=null,msg='';
+    checks.forEach(function(c){
+      $(c[0]).classList.toggle('invalid',!c[1]);
+      if(!c[1]&&!firstBad){firstBad=$(c[0]);msg=c[2];}
+    });
+    var err=$('coError');
+    if(firstBad){err.textContent=msg;err.classList.add('show');firstBad.focus();return;}
+    err.classList.remove('show');
+    order.qty=parseInt($('coQtd').value,10)||1;
+    order.addr={nome:v('coNome'),email:v('coEmail'),telefone:v('coTel'),cpf:v('coCpf'),
+      cep:v('coCep'),rua:v('coRua'),numero:v('coNum'),complemento:v('coComp'),
+      bairro:v('coBairro'),cidade:v('coCidade'),uf:v('coUf')};
+    var t=totals(), code=pixPayload(t.total,order.code);
+    $('coSummary2').innerHTML=summaryHtml();
+    $('coAddrBox').innerHTML=addrHtml();
+    $('pixTotal').textContent=money(t.total);
+    $('pixCode').value=code;
+    $('pixFeedback').textContent='';
+    var qr=$('pixQr');qr.innerHTML='';
+    if(window.QRCode){new QRCode(qr,{text:code,width:232,height:232,correctLevel:QRCode.CorrectLevel.M});}
+    else{qr.textContent='Usa o Pix copia e cola aqui embaixo.';}
+    showStep(2);
+  });
+  $('coBack').addEventListener('click',function(){showStep(1);});
+  $('coPaid').addEventListener('click',function(){
+    if(!order)return;
+    $('coOrderNum').textContent=order.code;
+    $('coSummary3').innerHTML=summaryHtml();
+    $('coAddrBox3').innerHTML=addrHtml();
+    showStep(3);
+  });
+  $('coReceipt').addEventListener('click',function(){
+    if(!order||!order.addr)return;
+    var t=totals(),a=order.addr;
+    var txt='SAMBOY TATTOO — Comprovante do pedido\n'
+      +'Pedido: '+order.code+'\n'
+      +'Produto: '+order.name+' x'+order.qty+' — '+money(t.sub)+'\n'
+      +'Frete: '+money(FRETE)+'\nTotal pago no Pix: '+money(t.total)+'\n\n'
+      +'Entregar para: '+a.nome+'\n'+a.rua+', '+a.numero+(a.complemento?' — '+a.complemento:'')+'\n'
+      +a.bairro+' - '+a.cidade+'/'+a.uf+' - CEP '+a.cep+'\n'
+      +'E-mail: '+a.email+'\nTelefone: '+a.telefone+'\n';
+    var blob=new Blob([txt],{type:'text/plain;charset=utf-8'});
+    var aEl=document.createElement('a');aEl.href=URL.createObjectURL(blob);
+    aEl.download='pedido-'+order.code+'.txt';document.body.appendChild(aEl);aEl.click();
+    document.body.removeChild(aEl);setTimeout(function(){URL.revokeObjectURL(aEl.href);},2000);
+  });
+  $('coDone').addEventListener('click',closePix);
+  $('pixClose').addEventListener('click',closePix);
   pixModal.addEventListener('click',function(e){if(e.target===pixModal)closePix();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closePix();});
-  document.getElementById('pixCopy').addEventListener('click',function(){
-    var ta=document.getElementById('pixCode'), fb=document.getElementById('pixFeedback');
+  $('pixCopy').addEventListener('click',function(){
+    var ta=$('pixCode'), fb=$('pixFeedback');
     function ok(){fb.textContent='Copiado ✓ Cola no app do banco.';}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok).catch(function(){ta.select();try{document.execCommand('copy');ok();}catch(e){fb.textContent='Seleciona o código e copia.';}});}
     else{ta.select();try{document.execCommand('copy');ok();}catch(e){fb.textContent='Seleciona o código e copia.';}}
