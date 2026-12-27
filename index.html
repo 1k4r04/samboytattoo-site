@@ -105,11 +105,15 @@
   .warn{border:2px solid var(--ink)}
   .warn strong{color:var(--ink)}
   /* LOJA */
-  .shop{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column}
+  .shop{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column}
+  .shop-top{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+  .shop-img{width:112px;height:132px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;flex:none}
+  .shop-info{min-width:0}
   .shop .badge{align-self:flex-start}
   .shop h3{margin:0;font-size:1.05rem}
-  .shop .size{font-family:'Bebas Neue',sans-serif;font-size:2.6rem;line-height:1;margin:8px 0 2px}
-  .shop .price-val{font-family:'Bebas Neue',sans-serif;font-size:1.9rem;line-height:1.1;margin:6px 0 4px}
+  .shop .size{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;line-height:1;margin:6px 0 2px}
+  .shop .price-val{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;line-height:1.1;margin:4px 0 0}
+  @media(max-width:420px){.shop-img{width:94px;height:116px}.shop-top{gap:13px}.shop .size{font-size:1.9rem}}
   .shop p{margin:0 0 16px;color:var(--muted);font-size:.92rem}
   .shop .btn{margin-top:auto;width:100%;padding:13px 10px;font-size:.95rem;text-align:center}
   .shop-note{color:var(--muted);font-size:.9rem;margin:14px 0 0}
@@ -308,103 +312,103 @@
     <p class="lead">Materiais de tatuagem à venda direto comigo: tinta preta, cartucho, luva, filme e o resto do dia a dia da sessão. Toca no que você quer e pede pelo WhatsApp.</p>
     <div class="price-grid">
       <div class="shop">
-        <span class="badge">Tinta preta</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-tinta-30ml.jpg" alt="Ilustração de frasco pequeno de tinta preta de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
         <h3>Tinta preta 30ml</h3>
         <div class="size">30ml</div>
-        <div class="price-val">R$ 92,90</div>
+        <div class="price-val">R$ 92,90</div></div></div>
         <p>Pra quem tá começando ou quer repor o preto do dia a dia.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20tinta%20preta%20de%2030ml%20%28R%24%2092%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Tinta preta</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-tinta-120ml.jpg" alt="Ilustração de frasco médio de tinta preta de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
         <h3>Tinta preta 120ml</h3>
         <div class="size">120ml</div>
-        <div class="price-val">R$ 154,90</div>
+        <div class="price-val">R$ 154,90</div></div></div>
         <p>O tamanho do meio, pra quem tatua com frequência.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20tinta%20preta%20de%20120ml%20%28R%24%20154%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Tinta preta</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-tinta-240ml.jpg" alt="Ilustração de frasco grande de tinta preta de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Tinta preta</span>
         <h3>Tinta preta 240ml</h3>
         <div class="size">240ml</div>
-        <div class="price-val">R$ 299,90</div>
+        <div class="price-val">R$ 299,90</div></div></div>
         <p>O maior, pra quem já tem bastante trabalho na agenda.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20tinta%20preta%20de%20240ml%20%28R%24%20299%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Cartucho</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-cartucho-03rl.jpg" alt="Ilustração de cartuchos de tatuagem de traço fino" loading="lazy" /><div class="shop-info"><span class="badge">Cartucho</span>
         <h3>Cartucho GT Premium 03RL</h3>
         <div class="size">03RL</div>
-        <div class="price-val">R$ 164,90</div>
+        <div class="price-val">R$ 164,90</div></div></div>
         <p>Caixa com 20 cartuchos. Traço fino pra lettering e detalhe.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20o%20cartucho%20GT%20Premium%2003RL%20caixa%20com%2020%20%28R%24%20164%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Cartucho</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-cartucho-05rl.jpg" alt="Ilustração de cartuchos de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Cartucho</span>
         <h3>Cartucho GT Premium 05RL</h3>
         <div class="size">05RL</div>
-        <div class="price-val">R$ 164,90</div>
+        <div class="price-val">R$ 164,90</div></div></div>
         <p>Caixa com 20 cartuchos. Traço do dia a dia, firme e limpo.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20o%20cartucho%20GT%20Premium%2005RL%20caixa%20com%2020%20%28R%24%20164%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Luva</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-luva.jpg" alt="Ilustração de luvas nitrílicas pretas e caixa" loading="lazy" /><div class="shop-info"><span class="badge">Luva</span>
         <h3>Luva nitrílica preta</h3>
         <div class="size">100un</div>
-        <div class="price-val">R$ 37,90</div>
+        <div class="price-val">R$ 37,90</div></div></div>
         <p>Caixa com 100 luvas pretas, pra sessão inteira sem faltar.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20luva%20nitr%C3%ADlica%20preta%20100un%20%28R%24%2037%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Filme</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-filme-pvc.jpg" alt="Ilustração de rolo de filme PVC transparente" loading="lazy" /><div class="shop-info"><span class="badge">Filme</span>
         <h3>Filme PVC</h3>
         <div class="size">28x300m</div>
-        <div class="price-val">R$ 19,90</div>
+        <div class="price-val">R$ 19,90</div></div></div>
         <p>Rolo grande pra proteger bancada, maca e equipamento.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20o%20filme%20PVC%2028x300m%20%28R%24%2019%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Papel toalha</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-papel-toalha.jpg" alt="Ilustração de dois rolos de papel toalha" loading="lazy" /><div class="shop-info"><span class="badge">Papel toalha</span>
         <h3>Papel toalha Snob</h3>
         <div class="size">2 rolos</div>
-        <div class="price-val">R$ 14,90</div>
+        <div class="price-val">R$ 14,90</div></div></div>
         <p>Pacote com 2 rolos, pra limpar sem soltar fiapo na pele.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20o%20papel%20toalha%20Snob%202%20rolos%20%28R%24%2014%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Batoque</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-batoque.jpg" alt="Ilustração de batoques para tinta de tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Batoque</span>
         <h3>Batoque M</h3>
         <div class="size">100un</div>
-        <div class="price-val">R$ 12,90</div>
+        <div class="price-val">R$ 12,90</div></div></div>
         <p>Pacote com 100 batoques tamanho M pra tinta da sessão.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20o%20batoque%20M%20100un%20%28R%24%2012%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Vaselina</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-vaselina.jpg" alt="Ilustração de pote de vaselina" loading="lazy" /><div class="shop-info"><span class="badge">Vaselina</span>
         <h3>Vaselina</h3>
         <div class="size">250g</div>
-        <div class="price-val">R$ 38,90</div>
+        <div class="price-val">R$ 38,90</div></div></div>
         <p>Pote de 250g pra deslizar a agulha e proteger a pele na sessão.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20vaselina%20250g%20%28R%24%2038%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Pomada</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-bepantriz.jpg" alt="Ilustração de bisnaga de pomada para tatuagem" loading="lazy" /><div class="shop-info"><span class="badge">Pomada</span>
         <h3>Bepantriz Tattoo</h3>
         <div class="size">20g</div>
-        <div class="price-val">R$ 22,90</div>
+        <div class="price-val">R$ 22,90</div></div></div>
         <p>A pomada que eu indico pros meus clientes cuidarem da tattoo.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20Bepantriz%20Tattoo%2020g%20%28R%24%2022%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
       <div class="shop">
-        <span class="badge">Treino</span>
+        <div class="shop-top"><img class="shop-img" src="assets/produto-pele-sintetica.jpg" alt="Ilustração de folha de pele sintética para treino" loading="lazy" /><div class="shop-info"><span class="badge">Treino</span>
         <h3>Pele sintética</h3>
         <div class="size">20x30</div>
-        <div class="price-val">R$ 18,90</div>
+        <div class="price-val">R$ 18,90</div></div></div>
         <p>Folha 20x30 pra treinar traço, sombra e rastelado.</p>
         <a class="btn dark" href="https://wa.me/5511957212065?text=Oi%21%20Quero%20pedir%20a%20pele%20sint%C3%A9tica%2020x30%20%28R%24%2018%2C90%29%20dos%20Materiais.%20Meu%20CEP%20%C3%A9%3A%20" target="_blank" rel="noopener">Pedir no WhatsApp →</a>
       </div>
     </div>
-    <p class="shop-note">Frete calculado pelo seu CEP — manda o CEP junto no WhatsApp que eu te passo o valor total antes de fechar o pedido.</p>
+    <p class="shop-note">Imagens ilustrativas dos produtos. Frete calculado pelo seu CEP — manda o CEP junto no WhatsApp que eu te passo o valor total antes de fechar o pedido.</p>
   </section>
 
   <section id="duvidas">
